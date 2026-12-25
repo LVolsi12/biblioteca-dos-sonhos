@@ -1,0 +1,39 @@
+:root {
+  /* Cores (definidas no projeto) */
+  --color-background: #101C2C;
+  --color-surface: #1D3048;
+  --color-border: #405570;          /* só decorativa: contraste insuficiente para controles */
+  --color-accent: #E5CB8D;
+  --color-accent-pressed: #CDB478;
+  --color-text: #F2EBDD;
+  --color-text-secondary: #B8C5D6;
+
+  /* Contorno de controles interativos: contraste mínimo de 3:1 com o fundo */
+  --color-control: #8497AF;
+
+  /* Tipografia: uma única família; a hierarquia vem de tamanho, peso e estilo */
+  --font: "Alegreya", Georgia, "Iowan Old Style", "Palatino Linotype", "Noto Serif", serif;
+  --regular: 400;
+  --medium: 500;
+  --semibold: 600;
+
+  /* O min() só atua com letras muito ampliadas, para que uma palavra caiba na tela */
+  --text-library: min(2.1875rem, 12vw);
+  --text-title: min(1.75rem, 11vw);
+  --text-section: min(1.4375rem, 10vw);
+  --text-chapter: min(1.3125rem, 9.5vw);
+  --text-button: min(1.3125rem, 9.5vw);
+  --text-body: min(1.1875rem, 9vw);
+  --text-time: min(1.125rem, 9vw);
+  --text-control: min(1.1875rem, 5.8vw);  /* três botões lado a lado, mesmo com letras enormes */
+  --text-small: max(17px, min(1.0625rem, 8.5vw));
+
+  --radius: 16px;
+  --gutter: 20px;
+  --tap: 48px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}

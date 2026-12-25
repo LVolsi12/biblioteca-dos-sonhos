@@ -1,0 +1,16 @@
+/* Alegreya, hospedada no projeto (licença SIL OFL em assets/fonts/OFL.txt).
+   Fontes variáveis: cada arquivo cobre todos os pesos usados, de 400 a 600. */
+@font-face {
+  font-family: "Alegreya";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../assets/fonts/alegreya.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Alegreya";
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../assets/fonts/alegreya-italic.woff2") format("woff2");
+}

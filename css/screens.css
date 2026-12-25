@@ -1,0 +1,177 @@
+/* Biblioteca ------------------------------------------------------------ */
+.library-header { text-align: center; padding: 0 0 26px; }
+.library-logo { width: 104px; height: 117px; margin: 0 auto 10px; }
+.library-header h1 { color: var(--color-accent); font-size: var(--text-library); line-height: 1.12; }
+.library-header p { margin-top: 8px; font-style: italic; color: var(--color-text-secondary); }
+.fleuron { width: 112px; height: auto; margin: 18px auto 0; }
+
+.resume {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  text-align: left;
+  line-height: 1.35;
+}
+.resume > span { min-width: 0; }
+.resume > .icon { width: 44px; height: 44px; max-width: none; max-height: none; color: var(--color-accent); }
+.resume strong { display: block; font-size: var(--text-button); font-weight: var(--semibold); color: var(--color-accent); }
+.resume__title { display: block; margin: 2px 0; font-weight: var(--medium); font-size: var(--text-body); line-height: 1.25; }
+.resume__where { display: block; font-size: var(--text-small); color: var(--color-text-secondary); }
+
+.volumes { display: grid; gap: 24px; }
+.volume { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--color-surface); }
+/* Ilustração inteira, na proporção original, com respiro em volta */
+.volume__cover { width: calc(100% - 72px); max-width: 300px; height: auto; margin: 16px auto 0; }
+.volume__body { padding: 10px 18px 20px; }
+.volume__number { color: var(--color-accent); font-size: var(--text-body); font-weight: var(--semibold); }
+.volume h2 { margin: 2px 0 6px; font-size: var(--text-title); }
+.volume .button { margin-top: 18px; }
+/* Um único link por cartão, com a área de toque estendida ao cartão inteiro */
+.volume .button::after { content: ""; position: absolute; inset: 0; }
+
+.library-footer { display: flex; justify-content: center; margin-top: 20px; }
+.library-footer .text-link { color: var(--color-text-secondary); padding: 6px 12px; }
+
+/* História -------------------------------------------------------------- */
+.story-head { margin: 12px 0 24px; }
+.story-head h1 { font-size: var(--text-title); }
+.story-head p { margin-top: 6px; }
+.story-head p + p { margin-top: 0; }
+.story-actions { display: grid; gap: 12px; }
+
+.chapters { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--color-border); }
+.chapters h2 { font-size: var(--text-section); font-weight: var(--semibold); margin-bottom: 14px; }
+.chapters ol { display: grid; gap: 12px; }
+.chapter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 76px;
+  padding: 14px 16px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  text-align: left;
+}
+.chapter .icon { width: 34px; height: 34px; color: var(--color-accent); }
+.chapter > span { min-width: 0; }
+.chapter__title { display: block; font-weight: var(--medium); font-size: var(--text-chapter); line-height: 1.25; }
+.chapter__meta { display: block; margin-top: 3px; color: var(--color-text-secondary); font-size: var(--text-small); }
+.chapter--current { border-color: var(--color-accent); }
+
+/* Reprodutor ------------------------------------------------------------ */
+.player { text-align: center; }
+.player__back { text-align: left; }
+.player__art {
+  width: 256px;
+  height: auto;
+  margin: 8px auto 14px;
+}
+.player h1 { margin: 4px 0; font-size: var(--text-title); }
+
+.progress { margin-top: 14px; }
+.progress input {
+  --progress: 0%;
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.progress input::-webkit-slider-runnable-track {
+  height: 12px;
+  border: 1.500px solid var(--color-control);
+  border-radius: 6px;
+  /* corte seco entre o trecho ouvido e o restante; não é um degradê */
+  background: linear-gradient(to right, var(--color-accent) var(--progress), var(--color-background) var(--progress));
+}
+.progress input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 30px;
+  height: 30px;
+  margin-top: -10.500px;
+  border: 3px solid var(--color-background);
+  border-radius: 50%;
+  background: var(--color-text);
+}
+.progress input::-moz-range-track { height: 9px; border: 1.500px solid var(--color-control); border-radius: 6px; background: var(--color-background); }
+.progress input::-moz-range-progress { height: 9px; border-radius: 6px; background: var(--color-accent); }
+.progress input::-moz-range-thumb { width: 24px; height: 24px; border: 3px solid var(--color-background); border-radius: 50%; background: var(--color-text); }
+.progress input:disabled { cursor: default; }
+.progress input:disabled::-webkit-slider-thumb { background: var(--color-control); }
+.progress__times { display: flex; justify-content: space-between; gap: 12px; font-size: var(--text-time); font-weight: var(--medium); font-variant-numeric: lining-nums tabular-nums; }
+
+.controls { display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; justify-items: center; gap: 4px; margin-top: 10px; }
+.control { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 84px; font-size: var(--text-control); line-height: 1.25; }
+.control--skip { padding: 18px 4px 8px; }
+.control--skip .icon { width: 40px; height: 40px; color: var(--color-accent); }
+.control[aria-disabled="true"] { cursor: default; color: var(--color-text-secondary); }
+.control[aria-disabled="true"] .icon { color: var(--color-control); }
+.control--main { max-width: 150px; font-weight: var(--semibold); }
+.control__disc { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 50%; background: var(--color-accent); color: var(--color-background); }
+.control__disc .icon { width: 48px; height: 48px; max-width: none; max-height: none; }
+.control:active .control__disc { background: var(--color-accent-pressed); }
+
+/* A linha existe mesmo vazia, para os controles não mudarem de lugar */
+.player__status { min-height: 1.5em; margin-top: 8px; font-size: var(--text-body); }
+.player__status:not(.is-error) { color: var(--color-text-secondary); }
+.player__status.is-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  text-align: left;
+}
+.player__status.is-error .icon { color: var(--color-accent); }
+.player__status.is-error span { min-width: 0; }
+
+.speed { margin-top: 10px; text-align: left; border-radius: var(--radius); background: var(--color-surface); }
+.speed__toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 60px; padding: 12px 18px; font-size: var(--text-body); text-align: left; }
+.speed__toggle[aria-expanded="true"] .icon { transform: rotate(180deg); }
+.speed__options { padding: 0 10px 10px; }
+.speed__option { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 8px 10px; border-radius: 10px; font-size: var(--text-body); cursor: pointer; }
+.speed__option input { -webkit-appearance: none; appearance: none; flex: none; width: 28px; height: 28px; margin: 0; border: 2px solid var(--color-control); border-radius: 50%; display: grid; place-items: center; }
+.speed__option input:checked { border-color: var(--color-accent); }
+.speed__option input:checked::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--color-accent); }
+.speed__option input:focus-visible { border-radius: 50%; }
+.speed__option:has(input:checked) { font-weight: var(--semibold); }
+
+.player__note { margin-top: 18px; color: var(--color-text-secondary); font-size: var(--text-small); }
+
+/* Telas baixas (iPhone SE, Safari com barras): a gravura cede lugar aos controles */
+@media (max-height: 760px) {
+  .player__art { width: 190px; margin: 0 auto 8px; }
+  .progress { margin-top: 6px; }
+}
+@media (max-height: 600px) {
+  .player__art { width: 136px; margin-bottom: 4px; }
+}
+@media (max-height: 460px) {
+  /* Aparelho deitado: só o essencial, para o botão central continuar à vista */
+  .player__art, .player > .meta { display: none; }
+  .control__disc { width: 80px; height: 80px; }
+  .progress, .controls { margin-top: 0; }
+}
+
+/* Instalação ------------------------------------------------------------ */
+.install h1 { margin-top: 12px; font-size: var(--text-title); }
+.install > p { margin-top: 10px; }
+.install__now { margin-top: 20px; }
+.steps { display: grid; gap: 12px; margin: 22px 0; }
+.steps li { display: flex; align-items: center; gap: 16px; min-height: 68px; padding: 14px 16px; border-radius: var(--radius); background: var(--color-surface); font-size: var(--text-chapter); line-height: 1.3; }
+.steps li > span { min-width: 0; }
+.steps .icon { width: 36px; height: 36px; color: var(--color-accent); }
+.steps small { display: block; margin-top: 4px; color: var(--color-text-secondary); font-size: var(--text-small); }

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "library": {
+    "name": "A Biblioteca dos\u00a0Sonhos",
+    "dedication": "Para quem me ensinou a sonhar.",
+    "narrator": "Lari"
+  },
+  "stories": [
+    {
+      "id": "volume-01",
+      "volume": 1,
+      "title": "A biblioteca onde o tempo adormece",
+      "narrator": "Lari",
+      "estimatedDuration": 1800,
+      "cover": "./assets/covers/volume-01.svg",
+      "playerArt": "./assets/illustrations/player-01.svg",
+      "lockScreenCover": "./assets/covers/volume-01.png",
+      "fullAudio": {
+        "id": "complete",
+        "title": "História completa",
+        "src": "./audio/volume-01/historia-completa.mp3",
+        "estimatedDuration": 1800
+      },
+      "chapters": [
+        {
+          "id": "00",
+          "title": "O convite",
+          "src": "./audio/volume-01/00-convite.mp3",
+          "estimatedDuration": 120
+        },
+        {
+          "id": "01",
+          "title": "A estrada que não tinha pressa",
+          "src": "./audio/volume-01/01-estrada.mp3",
+          "estimatedDuration": 360
+        },
+        {
+          "id": "02",
+          "title": "A casa que o esperava",
+          "src": "./audio/volume-01/02-casa.mp3",
+          "estimatedDuration": 300
+        },
+        {
+          "id": "03",
+          "title": "A biblioteca das coisas que não cabem em palavras",
+          "src": "./audio/volume-01/03-biblioteca.mp3",
+          "estimatedDuration": 420
+        },
+        {
+          "id": "04",
+          "title": "O livro que sonhava",
+          "src": "./audio/volume-01/04-sonho.mp3",
+          "estimatedDuration": 300
+        },
+        {
+          "id": "05",
+          "title": "Onde o tempo repousa",
+          "src": "./audio/volume-01/05-repouso.mp3",
+          "estimatedDuration": 300
+        }
+      ]
+    }
+  ]
+}
